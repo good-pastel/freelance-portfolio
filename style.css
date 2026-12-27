@@ -130,3 +130,13 @@ h1 span,h2 span{color:#819d83}
   .portfolio-grid-real .project-image-visual { min-height: 190px; }
   .project-actions { gap: 10px 16px; }
 }
+
+
+/* Fastwork service links — matched to the existing warm ivory and forest palette */
+.fastwork-service-cta{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;margin-top:18px;padding:13px 16px;border:1px solid #29483c;border-radius:999px;background:#29483c;color:#fff;text-decoration:none;font:700 12px "DM Sans",sans-serif;letter-spacing:.1px;transition:transform .2s ease,background .2s ease,box-shadow .2s ease;box-shadow:0 7px 16px rgba(41,72,60,.12)}
+.fastwork-service-cta:hover{background:#3d6652;transform:translateY(-2px);box-shadow:0 10px 20px rgba(41,72,60,.16)}
+.fastwork-service-cta span{color:#e5b28f;font-size:16px}
+.contact-actions{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.button-secondary{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 21px;border:1px solid #dce4d9;border-radius:999px;background:#fffefa;color:#29483c;text-decoration:none;font:700 13px "DM Sans",sans-serif;transition:all .2s ease}
+.button-secondary:hover{border-color:#9db39e;background:#f4f6ef}
+@media(max-width:800px){.contact-actions{align-items:stretch}.contact-actions .button{width:100%;justify-content:center}}
