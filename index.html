@@ -1,478 +1,120 @@
 <!doctype html>
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Professional Data Entry & Documentation Services</title>
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
-    />
-    <style>
-      html,
-      body {
-        overflow-x: hidden;
-
-        max-width: 100%;
-      }
-      * {
-        box-sizing: border-box;
-        scroll-behavior: smooth;
-      }
-      body {
-        margin: 0;
-        font-family:
-          Segoe UI,
-          sans-serif;
-        background: #f8fafc;
-        color: #1e293b;
-      }
-      nav {
-        position: sticky;
-        top: 0;
-        padding: 15px 8%;
-        display: flex;
-        justify-content: space-between;
-        background: rgba(15, 23, 42, 0.8);
-        backdrop-filter: blur(10px);
-        color: #fff;
-        z-index: 100;
-      }
-      header {
-        min-height: 90vh;
-        background: linear-gradient(135deg, #020617, #1e3a8a);
-        color: #fff;
-        padding: 80px 8%;
-        display: flex;
-        align-items: center;
-      }
-      .hero {
-        width: 100%;
-
-        max-width: 1200px;
-
-        margin: auto;
-
-        display: grid;
-
-        grid-template-columns: 1.5fr 1fr;
-
-        gap: 30px;
-      }
-      .glass {
-        background: rgba(255, 255, 255, 0.08);
-
-        width: 100%;
-
-        max-width: 100%;
-
-        overflow: hidden;
-        padding: 35px;
-        border-radius: 28px;
-        backdrop-filter: blur(12px);
-      }
-      .btn {
-        padding: 14px 25px;
-        background: #2563eb;
-        color: #fff;
-        border-radius: 14px;
-        text-decoration: none;
-      }
-      section {
-        padding: 80px 8%;
-      }
-      .grid {
-        display: grid;
-        gap: 25px;
-      }
-      .g3 {
-        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      }
-      .card {
-        background: #fff;
-        padding: 25px;
-        border-radius: 24px;
-        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
-        transition: 0.3s;
-      }
-
-      .card h3 {
-        margin-bottom: 20px;
-
-        font-size: 22px;
-      }
-
-      .card ul {
-        padding-left: 20px;
-
-        margin-bottom: 20px;
-      }
-
-      .card li {
-        margin-bottom: 10px;
-      }
-
-      .card small {
-        display: block;
-
-        margin-top: 15px;
-
-        color: #64748b;
-
-        line-height: 1.6;
-      }
-      .card:hover {
-        transform: translateY(-8px);
-      }
-      .counter {
-        font-size: 36px;
-        color: #2563eb;
-        font-weight: 700;
-      }
-      .timeline {
-        border-left: 3px solid #2563eb;
-        padding-left: 20px;
-      }
-      .step {
-        margin: 25px 0;
-      }
-      .testi {
-        font-style: italic;
-      }
-      .faq details {
-        background: white;
-        padding: 18px;
-        border-radius: 16px;
-        margin: 10px 0;
-      }
-      form {
-        max-width: 700px;
-        margin: auto;
-      }
-      .inp {
-        width: 100%;
-        padding: 14px;
-        margin: 10px 0;
-        border-radius: 12px;
-        border: 1px solid #ddd;
-      }
-      button {
-        width: 100%;
-        padding: 14px;
-        background: #2563eb;
-        color: #fff;
-        border: none;
-        border-radius: 12px;
-      }
-      footer {
-        background: #020617;
-        color: #fff;
-        padding: 25px;
-        text-align: center;
-      }
-      .whatsapp {
-        position: fixed;
-        bottom: 20px;
-        right: 20px;
-        background: #25d366;
-        color: white;
-        border-radius: 50%;
-        width: 64px;
-
-        height: 64px;
-
-        display: flex;
-
-        align-items: center;
-
-        justify-content: center;
-
-        padding: 0;
-      }
-      @media (max-width: 768px) {
-        html,
-        body {
-          overflow-x: hidden;
-        }
-
-        header {
-          padding: 60px 20px;
-
-          min-height: auto;
-        }
-
-        .hero {
-          display: flex;
-
-          flex-direction: column;
-
-          width: 100%;
-
-          gap: 25px;
-        }
-
-        .glass {
-          width: 100%;
-
-          padding: 32px;
-
-          border-radius: 28px;
-        }
-
-        .glass:last-child {
-          margin-top: 0;
-        }
-
-        .hero h1 {
-          font-size: 40px;
-
-          line-height: 1.1;
-        }
-
-        .hero p {
-          font-size: 18px;
-
-          max-width: 100%;
-
-          line-height: 1.7;
-        }
-
-        nav {
-          padding: 18px 24px;
-
-          gap: 30px;
-        }
-
-        nav b {
-          max-width: 180px;
-        }
-
-        nav span {
-          margin-left: auto;
-
-          text-align: right;
-
-          font-size: 15px;
-
-          line-height: 1.4;
-        }
-
-        .whatsapp {
-          bottom: 110px;
-
-          right: 20px;
-        }
-      }
-    </style>
-  </head>
-  <body>
-    <nav><b>Devi Yolanda Services</b><span>Available for Freelance</span></nav>
-    <header>
-      <div class="hero">
-        <div class="glass">
-          <h1>Professional Data Entry & Documentation Services</h1>
-          <p>
-            Helping businesses, students and professionals with accurate and
-            confidential document processing.
-          </p>
-          <p>✔ Technical Writer Background ✔ 99% Accuracy ✔ Fast Delivery</p>
-          <a class="btn" href="#contact">Start Project</a>
-        </div>
-        <div class="glass">
-          <h3>Trusted Expertise</h3>
-          <p>3+ Years Documentation</p>
-          <p>Excel • Word • PDF</p>
-          <p>Manual Quality Check</p>
-        </div>
-      </div>
-    </header>
-
-    <section>
-      <h2>Statistics</h2>
-      <div class="grid g3">
-        <div class="card">
-          <div class="counter">3+</div>
-          Years Experience
-        </div>
-        <div class="card">
-          <div class="counter">99%</div>
-          Accuracy
-        </div>
-        <div class="card">
-          <div class="counter">24h</div>
-          Average Response
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>Workflow</h2>
-      <div class="timeline">
-        <div class="step">
-          <b>1. Upload File</b>
-          <p>Send your file and requirements.</p>
-        </div>
-        <div class="step">
-          <b>2. Processing</b>
-          <p>Typing, formatting and validation.</p>
-        </div>
-        <div class="step">
-          <b>3. Delivery</b>
-          <p>Receive polished document.</p>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>Pricing</h2>
-
-      <div class="grid g3">
-        <div class="card">
-          <h3>📝 Document Typing Services</h3>
-
-          <ul>
-            <li>IDR 5,000 / page</li>
-
-            <li>IDR 12,000 / page</li>
-          </ul>
-
-          <small>
-            Standard text documents, theses, reports, tables, and charts.
-          </small>
-        </div>
-
-        <div class="card">
-          <h3>⭐ Data Entry Services</h3>
-
-          <p>IDR 15,000 – IDR 50,000 / hour</p>
-
-          <small> Excel • Google Sheets • Databases </small>
-        </div>
-
-        <div class="card">
-          <h3>⏰ Availability</h3>
-
-          <p>Weekends Only</p>
-
-          <small>
-            Fast turnaround times
-
-            <br />
-
-            Responsive communication throughout the project
-          </small>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2>Testimonials</h2>
-      <div class="grid g3">
-        <div class="card testi">"Fast and neat result."</div>
-        <div class="card testi">"Highly professional."</div>
-        <div class="card testi">"Will order again."</div>
-      </div>
-    </section>
-
-    <section class="faq">
-      <h2>FAQ</h2>
-      <details>
-        <summary>Is my document confidential?</summary>
-        <p>Yes, all files are treated confidentially.</p>
-      </details>
-      <details>
-        <summary>How long is delivery?</summary>
-        <p>
-          Most projects are delivered within 24 hours. During periods of high
-          demand, requests will be processed in the order they are received.
-        </p>
-      </details>
-    </section>
-
-    <section id="contact">
-      <h2>Contact Me</h2>
-      <div id="form-status"></div>
-      <form
-        id="contact-form"
-        action="https://script.google.com/macros/s/AKfycby3Xv--ljzxNQbsVD3cBxRPqw1hQDJIlHkDxdw28868gw41yxOkb4pAqwwbXol6f8aZ/exec"
-        method="POST"
-      >
-        <input class="inp" name="name" required placeholder="Name" />
-        <input
-          class="inp"
-          type="email"
-          name="email"
-          required
-          placeholder="Email"
-        />
-        <select class="inp" id="service">
-          <option>Typing</option>
-
-          <option>Data Entry</option>
-
-          <option>Formatting</option>
-        </select>
-
-        <textarea
-          class="inp"
-          id="project"
-          placeholder="Describe your project"
-        ></textarea>
-
-        <textarea name="message" id="message" hidden></textarea>
-        <button>Send Message</button>
-      </form>
-    </section>
-
-    <a class="whatsapp" href="https://wa.me/6285121001291"
-      ><i class="bi bi-whatsapp"></i
-    ></a>
-    <footer>©2026 Devi Yolanda • Freelance Portfolio</footer>
-    <script>
-      const f = document.getElementById("contact-form");
-      const s = document.getElementById("form-status");
-
-      f.addEventListener("submit", async (e) => {
-        e.preventDefault();
-
-        /* Ambil field */
-
-        const service = document.getElementById("service");
-
-        const project = document.getElementById("project");
-
-        const message = document.getElementById("message");
-
-        /* Gabungkan */
-
-        message.value = `Service : ${service.value}
-
-Project :
-
-${project.value}`;
-
-        s.innerHTML = "📨 Sending your request...";
-
-        try {
-          await fetch(
-            f.action,
-
-            {
-              method: "POST",
-
-              body: new FormData(f),
-
-              mode: "no-cors",
-            },
-          );
-
-          s.innerHTML = "✅ Thank you! I'll get back to you soon.";
-
-          f.reset();
-        } catch {
-          s.innerHTML = "Failed to send";
-        }
-      });
-    </script>
-  </body>
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#f4f9fc" name="theme-color"/>
+<meta content="Devi Yolanda — Excel Reporting, Data Visualization and Technical Documentation." name="description"/>
+<title>Devi Yolanda | Excel Reporting &amp; Technical Documentation</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="site-header">
+<a aria-label="Devi Yolanda home" class="brand" href="#home"><span aria-label="Devi Yolanda monogram" class="brand-mark">
+<svg aria-hidden="true" role="img" viewbox="0 0 48 48">
+<path class="monogram-d" d="M10.5 8.5H22.2C31.5 8.5 37.2 14.6 37.2 24S31.5 39.5 22.2 39.5H10.5V8.5Z"></path>
+<path class="monogram-y" d="M17.8 16.2L25.2 24.1L32.4 16.2M25.2 24.1V34.5"></path>
+<path class="monogram-accent" d="M36.6 7.4L39.1 10L36.6 12.6L34.1 10Z"></path>
+</svg>
+</span><span>devi yolanda</span></a>
+<button aria-expanded="false" aria-label="Open navigation" class="menu-toggle">☰</button>
+<nav aria-label="Main navigation" class="nav">
+<a data-i18n="nav_home" href="#home">Home</a><a data-i18n="nav_about" href="#about">About</a><a data-i18n="nav_services" href="#services">Services</a><a data-i18n="nav_portfolio" href="#portfolio">Portfolio</a><a class="nav-cta" data-i18n="nav_brief" href="#contact">Send a project brief <span>↗</span></a>
+</nav>
+<div aria-label="Language selector" class="language-switch" role="group">
+<button aria-pressed="true" class="lang-option active" data-lang="ID" type="button">ID</button>
+<span aria-hidden="true" class="language-divider">|</span>
+<button aria-pressed="false" class="lang-option" data-lang="EN" type="button">EN</button>
+</div>
+</header>
+<main>
+<section class="hero section-wrap" id="home">
+<div class="hero-copy">
+<p class="eyebrow" data-i18n="hero_eyebrow"><span class="eyebrow-dot"></span> FREELANCE · REMOTE · PROJECT-BASED</p>
+<h1 data-i18n="hero_title">Making data clear.<br/><span>Making work simpler.</span></h1>
+<p class="hero-lead" data-i18n="hero_lead">I help teams turn spreadsheets into useful insights and complex processes into clear, practical documentation.</p>
+<div class="hero-actions">
+<a class="button button-primary" data-i18n="hero_btn_work" href="#portfolio">Explore my work <span>↗</span></a>
+<a class="text-link" data-i18n="hero_btn_services" href="#services">Explore services <span>↓</span></a>
+</div>
+<div class="hero-meta"><span data-i18n="meta_jakarta">Based in Jakarta, Indonesia</span><i></i><span data-i18n="meta_remote">Available for remote projects</span></div>
+</div>
+<div aria-label="Abstract data dashboard illustration" class="hero-art">
+<div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+<div class="art-note note-top"><span class="note-icon">↗</span><span><b data-i18n="art_clear">Clear insights</b><small data-i18n="art_raw">From raw data</small></span></div>
+<div class="dashboard-card">
+<div class="dash-top"><span class="dash-label" data-i18n="art_overview">REPORT OVERVIEW</span><span class="dash-dots">•••</span></div>
+<div class="dash-number" data-i18n="art_performance">Performance <span>+18.6%</span></div>
+<div class="dash-bars"><i style="height:36%"></i><i style="height:53%"></i><i style="height:44%"></i><i style="height:72%"></i><i style="height:61%"></i><i style="height:88%"></i><i style="height:76%"></i><i style="height:100%"></i></div>
+<div class="dash-foot"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span></div>
+</div>
+<div class="art-note note-bottom"><span class="note-icon orange">✓</span><span><b data-i18n="art_structured">Structured &amp; reliable</b><small data-i18n="art_reports">Reports · Guides · SOPs</small></span></div>
+</div>
+</section>
+<section class="intro-band">
+<div class="section-wrap intro-inner">
+<p data-i18n="intro_label">WHAT I DO</p><h2 data-i18n="intro_title">Thoughtful reporting and documentation<br class="desktop-only"/> for better everyday decisions.</h2>
+</div>
+</section>
+<section class="section-wrap section" id="about">
+<div class="section-heading"><div><p class="eyebrow" data-i18n="about_label">A LITTLE ABOUT ME</p><h2 data-i18n="about_title">Organized information.<br/><span>Better outcomes.</span></h2></div><p class="section-description" data-i18n="about_desc">I’m Devi, a Technical Writer with around three years of experience creating IT operations documentation. I also work with Microsoft Excel to organize data, build Pivot Table and Pivot Chart reports, and create practical dashboards. I enjoy making information easier to understand, use, and maintain.</p></div>
+<div class="expertise-row">
+<div class="expertise-item"><span class="expertise-icon">▦</span><div><b data-i18n="expertise_excel">Excel &amp; Reporting</b><small data-i18n="expertise_excel_sub">Pivot Tables · Charts · Dashboards</small></div></div>
+<div class="expertise-item"><span class="expertise-icon icon-orange">≡</span><div><b data-i18n="expertise_writing">Technical Writing</b><small data-i18n="expertise_writing_sub">SOP · User Guides · IT Documents</small></div></div>
+<div class="expertise-item"><span class="expertise-icon">⌘</span><div><b data-i18n="expertise_data">Data Preparation</b><small data-i18n="expertise_data_sub">Cleaning · Formatting · Validation</small></div></div>
+</div>
+</section>
+<section class="section services-section" id="services">
+<div class="section-wrap">
+<div class="section-title-row"><div><p class="eyebrow" data-i18n="services_label">HOW I CAN HELP</p><h2 data-i18n="services_title">Services designed<br/><span>around your workflow.</span></h2></div><p class="section-description" data-i18n="services_desc">Practical, clearly scoped support for your reporting and documentation needs.</p></div>
+<div class="service-grid">
+<article class="service-card"><div class="service-top"><span class="service-icon">▥</span><span class="service-index">01 / EXCEL</span></div><h3 data-i18n="service_excel_title">Excel Dashboard<br/>&amp; Data Visualization</h3><p data-i18n="service_excel_desc">Turn raw spreadsheets into clear summaries, KPI views, and interactive reports.</p><ul data-i18n="service_excel_list"><li>Pivot Tables &amp; Pivot Charts</li><li>KPI and performance summaries</li><li>Clean, easy-to-use dashboards</li></ul><div class="price-list"><p class="price-heading" data-i18n="price_heading_1">Pilihan Paket</p><div class="price-row"><span data-i18n="price_1_1_label">Basic – Data Cleaning &amp; Pivot</span><strong data-i18n="price_1_1_amount">Rp250.000</strong></div><div class="price-row"><span data-i18n="price_1_2_label">Standard – Pivot &amp; Dashboard</span><strong data-i18n="price_1_2_amount">Rp450.000</strong></div><div class="price-row"><span data-i18n="price_1_3_label">Premium – Interactive Dashboard</span><strong data-i18n="price_1_3_amount">Rp750.000</strong></div></div><div class="service-output"><p class="output-heading" data-i18n="output_heading_1">Output:</p><ul class="output-list"><li data-i18n="output_1_1">File Excel (.xlsx).</li><li data-i18n="output_1_2">Pivot Table dan Pivot Chart.</li><li data-i18n="output_1_3">KPI dan visualisasi data.</li><li data-i18n="output_1_4">Format laporan yang rapi.</li><li data-i18n="output_1_5">Maksimal 1–2 kali revisi sesuai paket.</li></ul></div></article>
+<article class="service-card featured"><div class="service-top"><span class="service-icon">▤</span><span class="service-index">02 / DOCUMENTATION</span></div><h3 data-i18n="service_doc_title">SOP, User Guide<br/>&amp; Technical Writing</h3><p data-i18n="service_doc_desc">Make processes and technical information clear, consistent, and easy to follow.</p><ul data-i18n="service_doc_list"><li>Standard Operating Procedures</li><li>User manuals &amp; work instructions</li><li>IT process documentation</li></ul><div class="price-list"><p class="price-heading" data-i18n="price_heading_2">Pilihan Paket</p><div class="price-row"><span data-i18n="price_2_1_label">Basic – SOP sederhana</span><strong data-i18n="price_2_1_amount">Rp250.000</strong></div><div class="price-row"><span data-i18n="price_2_2_label">Standard – User Guide</span><strong data-i18n="price_2_2_amount">Rp450.000</strong></div><div class="price-row"><span data-i18n="price_2_3_label">Premium – Technical Manual</span><strong data-i18n="price_2_3_amount">Rp800.000</strong></div></div><div class="service-output"><p class="output-heading" data-i18n="output_heading_2">Output:</p><ul class="output-list"><li data-i18n="output_2_1">Dokumen Microsoft Word dan PDF.</li><li data-i18n="output_2_2">Struktur heading yang konsisten.</li><li data-i18n="output_2_3">Tabel dan ilustrasi jika diperlukan.</li><li data-i18n="output_2_4">Bahasa Indonesia profesional.</li><li data-i18n="output_2_5">Revisi sesuai batas paket.</li></ul></div></article>
+<article class="service-card"><div class="service-top"><span class="service-icon">⌁</span><span class="service-index">03 / DATA</span></div><h3 data-i18n="service_data_title">Data Cleaning<br/>&amp; Reporting</h3><p data-i18n="service_data_desc">Prepare inconsistent data for reliable reporting and easier analysis.</p><ul data-i18n="service_data_list"><li>Duplicate and blank checks</li><li>Data formatting &amp; standardization</li><li>Summary and quality notes</li></ul><div class="price-list"><p class="price-heading" data-i18n="price_heading_3">Harga berdasarkan jumlah data</p><div class="price-row"><span data-i18n="price_3_1_label">Basic – Maks. 1.000 baris</span><strong data-i18n="price_3_1_amount">Rp150.000</strong></div><div class="price-row"><span data-i18n="price_3_2_label">Standard – Maks. 5.000 baris</span><strong data-i18n="price_3_2_amount">Rp300.000</strong></div><div class="price-row"><span data-i18n="price_3_3_label">Premium – Maks. 10.000 baris</span><strong data-i18n="price_3_3_amount">Rp500.000</strong></div></div><div class="service-output"><p class="output-heading" data-i18n="output_heading_3">Hasil pekerjaan:</p><ul class="output-list"><li data-i18n="output_3_1">Data duplikat dibersihkan.</li><li data-i18n="output_3_2">Format data distandardisasi.</li><li data-i18n="output_3_3">Data kosong dan anomali ditandai.</li><li data-i18n="output_3_4">File hasil dan ringkasan pekerjaan.</li></ul></div></article>
+</div><p class="pricing-policy" data-i18n="pricing_policy">Aturan harga: batas revisi, jumlah file, jumlah halaman/baris, dan sumber data harus disepakati sejak awal. Permintaan tambahan di luar ruang lingkup akan dikenakan biaya tambahan.</p>
+</div>
+</section>
+<section class="section-wrap section" id="portfolio">
+<div class="section-title-row portfolio-heading"><div><p class="eyebrow" data-i18n="portfolio_label">SELECTED WORK</p><h2 data-i18n="portfolio_title">Some things I’ve<br/><span>worked on.</span></h2></div><p class="section-description" data-i18n="portfolio_desc">A selection of sample projects that demonstrate my approach to reporting and technical documentation.</p></div>
+<div class="portfolio-grid portfolio-grid-real">
+<article class="project-card project-wide">
+<div class="project-visual project-image-visual"><img src="assets/images/sales-dashboard.png" alt="Sales performance dashboard preview" loading="lazy"></div>
+<div class="project-info"><div class="project-tags"><span>EXCEL</span><span>DATA VISUALIZATION</span></div><h3 data-i18n="project_sales_title">Dashboard Performa Penjualan</h3><p data-i18n="project_sales_desc">Dashboard penjualan berbasis data contoh, dengan KPI pendapatan, pesanan, tren bulanan, kategori, dan wilayah.</p><div class="project-actions"><a class="project-link" href="assets/images/sales-dashboard.png" target="_blank" rel="noopener" data-i18n="preview_link">Lihat preview ↗</a><a class="project-link project-download" href="assets/samples/01_Sales_Performance_Dashboard.xlsx" download data-i18n="download_excel">Unduh file Excel ↓</a></div></div>
+</article>
+<article class="project-card">
+<div class="project-visual project-image-visual"><img src="assets/images/it-operations-sop-preview.png" alt="Three-page IT Operations SOP document preview" loading="lazy"></div>
+<div class="project-info"><div class="project-tags"><span>TECHNICAL WRITING</span><span>SOP · PDF</span></div><h3 data-i18n="project_sop_title">SOP Operasional TI</h3><p data-i18n="project_sop_desc">Dokumen prosedur server monitoring dan penanganan awal insiden, mencakup kontrol dokumen, peran, prasyarat, prosedur, troubleshooting, KPI, dan kepatuhan.</p><div class="project-actions"><a class="project-link" href="assets/samples/02_SOP_IT_Operations_Server_Monitoring.pdf" target="_blank" rel="noopener" data-i18n="preview_link">Lihat dokumen ↗</a><a class="project-link project-download" href="assets/samples/02_SOP_IT_Operations_Server_Monitoring.pdf" download data-i18n="download_pdf">Unduh PDF ↓</a></div></div>
+</article>
+<article class="project-card">
+<div class="project-visual project-image-visual"><img src="assets/images/it-asset-dashboard.png" alt="IT asset inventory dashboard preview" loading="lazy"></div>
+<div class="project-info"><div class="project-tags"><span>EXCEL</span><span>IT REPORTING</span></div><h3 data-i18n="project_inventory_title">Laporan Inventaris Aset TI</h3><p data-i18n="project_inventory_desc">Dashboard inventaris server yang merangkum status pengelolaan aset, distribusi sistem operasi, dan konektivitas security agent.</p><div class="project-actions"><a class="project-link" href="assets/images/it-asset-dashboard.png" target="_blank" rel="noopener" data-i18n="preview_link">Lihat preview ↗</a><a class="project-link project-download" href="assets/samples/03_IT_Asset_Inventory_Dashboard.xlsx" download data-i18n="download_excel">Unduh file Excel ↓</a></div></div>
+</article>
+</div>
+<p class="sample-note" data-i18n="sample_note">Project previews and downloadable sample files are provided for portfolio demonstration. Data is synthetic; the SOP is a sample and is not approved for operational use.</p>
+</section>
+<section class="process-band">
+<div class="section-wrap process-inner"><div><p class="eyebrow" data-i18n="process_label">SIMPLE &amp; TRANSPARENT</p><h2 data-i18n="process_title">A clear process,<br/><span>from brief to delivery.</span></h2></div><div class="process-steps"><div data-i18n="process_1"><b>01</b><span><strong>Share your brief</strong><small>Send your files, goals, and expected output via chat.</small></span></div><div data-i18n="process_2"><b>02</b><span><strong>Confirm the scope</strong><small>We agree on deliverables, timeline, and pricing.</small></span></div><div data-i18n="process_3"><b>03</b><span><strong>Review &amp; delivery</strong><small>Receive your files with agreed revisions included.</small></span></div></div></div>
+</section>
+<section class="section-wrap contact-section" id="contact">
+<div class="contact-card"><div><p class="eyebrow" data-i18n="contact_label">HAVE A PROJECT IN MIND?</p><h2 data-i18n="contact_title">Let’s make your<br/><span>next task simpler.</span></h2><p data-i18n="contact_desc">Have a project in mind? Send the details in writing and I’ll review your brief, confirm the scope, and reply with the next steps. I work through chat and written messages; no phone calls or live meetings are required.</p></div><div class="contact-actions"><a class="button button-primary" data-i18n="contact_button" href="mailto:YOUR_EMAIL@example.com?subject=Freelance%20Project%20Brief">Send a project brief <span>↗</span></a><p data-i18n="contact_note">Written communication only · Email or chat · No calls or meetings</p></div></div>
+</section>
+</main>
+<footer class="footer"><a class="brand" href="#home"><span aria-label="Devi Yolanda monogram" class="brand-mark">
+<svg aria-hidden="true" role="img" viewbox="0 0 48 48">
+<path class="monogram-d" d="M10.5 8.5H22.2C31.5 8.5 37.2 14.6 37.2 24S31.5 39.5 22.2 39.5H10.5V8.5Z"></path>
+<path class="monogram-y" d="M17.8 16.2L25.2 24.1L32.4 16.2M25.2 24.1V34.5"></path>
+<path class="monogram-accent" d="M36.6 7.4L39.1 10L36.6 12.6L34.1 10Z"></path>
+</svg>
+</span><span>devi yolanda</span></a><p data-i18n="footer_services">Excel Reporting · Data Visualization · Technical Documentation</p><span>© <span id="year"></span> Devi Yolanda. All rights reserved.</span></footer>
+<script src="script.js"></script>
+</body>
 </html>
