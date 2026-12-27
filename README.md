@@ -1,4 +1,4 @@
-# Devi Yolanda Portfolio | Freelance Services & Career Opportunities
+# Devi Yolanda Freelance Services Portfolio
 
 A responsive personal portfolio website designed to showcase my professional skills, freelance services, and practical projects in Technical Writing, Data Analytics, Excel Reporting, and Administrative Support.
 
